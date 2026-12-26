@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Apple-like parts, working example</title>
+<meta name="description" content="Nav glass, line-up, pinned scroll scene, glass slider, dashboard and footer in plain HTML, CSS and JavaScript.">
+<link rel="stylesheet" href="apple-style.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><b>Example</b><a href="#lineup">Line-up</a><a href="#glass">Glass</a><a href="#dash">Dashboard</a><a class="btn" href="#lineup">Choose</a></header>
+<main id="main">
+<section class="band center"><h1>Quiet. Big. Clear.</h1><p class="lead">Every part on this page is yours to copy.</p></section>
+
+<section class="band pale" id="lineup" aria-labelledby="h-line"><h2 id="h-line">Explore the houses.</h2>
+<div class="rail" role="region" aria-label="Four houses" tabindex="0"><ul><li><article class="card"><div class="shape"><svg viewBox="0 0 120 90" aria-hidden="true"><path d="M8 44 60 10l52 34" fill="none" stroke="#1d1d1f" stroke-width="6" stroke-linejoin="round"/><path d="M20 40 60 14l40 26v42H20z" fill="currentColor"/><path d="M52 58h16v24H52zM30 50h14v14H30zM76 50h14v14H76z" fill="#fff"/></svg></div><div class="dots"><button type="button" data-colour="#8c4a35" data-name="brick" aria-pressed="false" aria-label="Cabin in brick"><i></i></button><button type="button" data-colour="#bfae8d" data-name="stone" aria-pressed="false" aria-label="Cabin in stone"><i></i></button><button type="button" data-colour="#33353a" data-name="black" aria-pressed="false" aria-label="Cabin in black"><i></i></button></div><h3>Cabin</h3><p>One room and a view.</p><p class="muted">From £40,000</p><a class="btn" href="#top" aria-label="See Cabin">See it</a></article></li><li><article class="card"><div class="shape"><svg viewBox="0 0 120 90" aria-hidden="true"><path d="M8 44 60 10l52 34" fill="none" stroke="#1d1d1f" stroke-width="6" stroke-linejoin="round"/><path d="M20 40 60 14l40 26v42H20z" fill="currentColor"/><path d="M52 58h16v24H52zM30 50h14v14H30zM76 50h14v14H76z" fill="#fff"/></svg></div><div class="dots"><button type="button" data-colour="#d9d7d0" data-name="white" aria-pressed="false" aria-label="Cottage in white"><i></i></button><button type="button" data-colour="#4d6f8f" data-name="blue" aria-pressed="false" aria-label="Cottage in blue"><i></i></button><button type="button" data-colour="#4d6b57" data-name="green" aria-pressed="false" aria-label="Cottage in green"><i></i></button></div><h3>Cottage</h3><p>Two floors, small garden.</p><p class="muted">From £180,000</p><a class="btn" href="#top" aria-label="See Cottage">See it</a></article></li><li><article class="card"><div class="shape"><svg viewBox="0 0 120 90" aria-hidden="true"><path d="M8 44 60 10l52 34" fill="none" stroke="#1d1d1f" stroke-width="6" stroke-linejoin="round"/><path d="M20 40 60 14l40 26v42H20z" fill="currentColor"/><path d="M52 58h16v24H52zM30 50h14v14H30zM76 50h14v14H76z" fill="#fff"/></svg></div><div class="dots"><button type="button" data-colour="#8c4a35" data-name="brick" aria-pressed="false" aria-label="Family in brick"><i></i></button><button type="button" data-colour="#bfae8d" data-name="stone" aria-pressed="false" aria-label="Family in stone"><i></i></button><button type="button" data-colour="#33353a" data-name="black" aria-pressed="false" aria-label="Family in black"><i></i></button></div><h3>Family</h3><p>Four bedrooms.</p><p class="muted">From £320,000</p><a class="btn" href="#top" aria-label="See Family">See it</a></article></li><li><article class="card"><div class="shape"><svg viewBox="0 0 120 90" aria-hidden="true"><path d="M8 44 60 10l52 34" fill="none" stroke="#1d1d1f" stroke-width="6" stroke-linejoin="round"/><path d="M20 40 60 14l40 26v42H20z" fill="currentColor"/><path d="M52 58h16v24H52zM30 50h14v14H30zM76 50h14v14H76z" fill="#fff"/></svg></div><div class="dots"><button type="button" data-colour="#d9d7d0" data-name="white" aria-pressed="false" aria-label="Studio in white"><i></i></button><button type="button" data-colour="#4d6f8f" data-name="blue" aria-pressed="false" aria-label="Studio in blue"><i></i></button><button type="button" data-colour="#4d6b57" data-name="green" aria-pressed="false" aria-label="Studio in green"><i></i></button></div><h3>Studio</h3><p>Work at the end of the garden.</p><p class="muted">From £26,000</p><a class="btn" href="#top" aria-label="See Studio">See it</a></article></li></ul></div></section>
+
+<section class="scene" aria-labelledby="h-scene" data-words='["Start with a line.","Up go the walls.","On goes the roof.","Home."]'><div class="pin"><h2 id="h-scene" class="tell">Home.</h2>
+<svg viewBox="0 0 600 400" role="img" aria-label="A house drawing itself as you scroll" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round">
+<path data-from="0" data-to=".25" data-how="line" pathLength="1" d="M60 340h480"/>
+<path data-from=".2" data-to=".5" fill="#d9e6f7" d="M150 340V190h300v150z"/>
+<path data-from=".45" data-to=".7" data-how="drop" fill="#1d1d1f" d="M125 195 300 80l175 115z"/>
+<g data-from=".65" data-to=".9" fill="#ffd98a"><path d="M185 225h60v50h-60zM355 225h60v50h-60z"/><path fill="#0f3a78" d="M275 250h50v90h-50z"/></g></svg>
+<a href="#glass">Skip the drawing</a></div></section>
+
+<section class="band dark" id="glass" aria-labelledby="h-glass"><h2 id="h-glass">Glass floats. Content stays put.</h2><p class="lead">One panel, one slider, one choice.</p>
+<div class="stage"><div class="panel glass"><div class="seg" role="group" aria-label="Time of day"><button type="button" aria-pressed="true">Day</button><button type="button" aria-pressed="false">Dusk</button><button type="button" aria-pressed="false">Night</button></div>
+<div><label for="week">Build</label><output for="week">Week 12 of 40</output><input type="range" id="week" min="1" max="40" value="12"></div></div></div></section>
+
+<section class="band pale" id="dash" aria-labelledby="h-dash"><h2 id="h-dash">Morning, Sam.</h2>
+<div class="stats"><div class="box"><b>£962k</b>in new work</div><div class="box"><b>4</b>jobs on site</div><div class="box"><b class="late">£9,570</b>late</div><div class="box"><b>3</b>visits booked</div></div>
+<div class="two"><div class="box rise"><h3>Needs your eye</h3><ul class="eye"><li><span><b>2 quotes</b> with no answer yet</span><button class="btn" type="button">See</button></li><li><span><b>1 invoice</b> is late</span><button class="btn" type="button">Remind</button></li></ul></div>
+<div class="box rise"><h3>Paid in</h3><ul class="bars"><li>£64k<span><i data-h="72"></i></span>Jul</li><li>£58k<span><i data-h="65"></i></span>Aug</li><li>£89k<span><i data-h="100"></i></span>Sep</li><li>£65k<span><i data-h="73"></i></span>Oct</li><li>£78k<span><i data-h="88"></i></span>Nov</li><li>£47k<span><i data-h="53"></i></span>Dec</li></ul></div></div></section>
+</main>
+<footer><div class="cols"><div><h3>Build</h3><a href="#lineup">Houses</a><a href="#glass">Glass</a></div><div><h3>Owner</h3><a href="#dash">Dashboard</a></div><div><h3>Page</h3><a href="#top">Back to top</a></div></div><p>Example data, all made up. An independent project, not linked to Apple.</p></footer>
+<script src="apple-style.js"></script>
+</body>
+</html>
